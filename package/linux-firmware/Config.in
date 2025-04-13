@@ -27,6 +27,15 @@ config BR2_PACKAGE_LINUX_FIRMWARE_INSIDE_SECURE_MINIFW
 
 endmenu # Crypto
 
+menu "CPU Microcode"
+
+config BR2_PACKAGE_LINUX_FIRMWARE_AMD_UCODE
+	bool "amd-ucode"
+	help
+	  Firmware blobs for AMD CPUs (amd-ucode).
+
+endmenu # CPU Microcode
+
 menu "Video firmware"
 
 config BR2_PACKAGE_LINUX_FIRMWARE_AMDGPU
