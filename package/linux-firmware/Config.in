@@ -850,6 +850,14 @@ config BR2_PACKAGE_LINUX_FIRMWARE_RP2
 	  Firmware files for the Comtrol RocketPort EXPRESS/INFINITY
 	  needed by the Linux rp2 kernel driver.
 
+config BR2_PACKAGE_LINUX_FIRMWARE_QCOM_QUPV3
+	bool "Qualcomm QUPv3 serial engine firmware"
+	help
+	  Firmware files for the serial engines (UART, I2C, SPI) of
+	  the Qualcomm Universal Peripheral v3, needed by the Linux
+	  qcom-geni-se kernel driver for engines that the boot
+	  firmware has not already set up.
+
 endmenu
 
 menu "NPU Firmware"
